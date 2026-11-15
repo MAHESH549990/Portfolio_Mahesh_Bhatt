@@ -1,4 +1,4 @@
-# Mahesh Bhatt — Portfolio
+# Portfolio Of Mahesh Bhatt
 
 A responsive, multi-section personal portfolio for Mahesh Bhatt, a BCA student specializing in Artificial Intelligence and Data Science. The site presents his profile, technical skills, education, projects, certificates, and contact information in a clean black-and-white design.
 
