@@ -12,6 +12,16 @@ const certificates = [
     featured: true,
   },
   {
+    title: 'Inovista · 36-Hour Hackathon',
+    subtitle: 'Tech Geeks Club (under SOEC(A)) · Graphic Era Hill University',
+    overview: 'Our team qualified among the top 50 teams in the 36-hour hackathon and advanced to the top 10.',
+    result: 'TOP 50 QUALIFIER · TOP 10 TEAM',
+    date: '30 OCTOBER – 1 NOVEMBER 2026 · 36 HOURS',
+    category: 'Hackathons',
+    icon: 'fa-people-group',
+    image: '/certificates/inovista-36-hour-hackathon-2026.png',
+  },
+  {
     title: 'NIRVAN Techfest · 24-Hour Hackathon',
     subtitle: 'Tech Geeks · Graphic Era Hill University',
     overview: 'Participated in the 24-hour hackathon at Techfest 2025, collaborating to build and present a solution.',
@@ -68,7 +78,7 @@ const certificates = [
 ];
 
 function CertificateCard({ certificate, index, onOpen }) {
-  const { title, subtitle, overview, date, icon, image, featured } = certificate;
+  const { title, subtitle, overview, result, date, icon, image, featured } = certificate;
 
   return (
     <article className={`credential-card achievement-card${featured ? ' featured-certificate' : ''}`}>
@@ -81,6 +91,7 @@ function CertificateCard({ certificate, index, onOpen }) {
         <h2>{title}</h2>
         <p className="certificate-subtitle">{subtitle}</p>
         <p className="certificate-overview">{overview}</p>
+        {result && <p className="certificate-result"><i className="fa-solid fa-trophy" aria-hidden="true" /> {result}</p>}
         <div className="credential-bottom"><span>{date}</span><i className="fa-solid fa-certificate" aria-hidden="true" /></div>
       </div>
       <button type="button" className="certificate-display certificate-open-image" onClick={() => onOpen(certificate)} aria-label={`View full ${title} certificate`}><img src={image} alt="" loading={featured ? 'eager' : 'lazy'} /><span className="certificate-view-hint"><i className="fa-solid fa-expand" aria-hidden="true" /> View full certificate</span></button>
